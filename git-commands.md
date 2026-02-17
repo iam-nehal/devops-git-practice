@@ -39,7 +39,7 @@ What it does: Downloads latest changes from remote repository.
 Example:
 git pull origin main
 
-**Viewing Changes**
+**Viewing Changes** **& History**
 
 git status
 What it does: Shows current state of files (modified, staged, untracked).
@@ -49,6 +49,12 @@ What it does: Displays commit history in short format.
 
 git diff 
 What it does: Shows line-by-line changes in files.
+
+git log
+What it does:Show full commit history.
+
+
+
 
 
 
