@@ -53,7 +53,8 @@ What it does: Shows line-by-line changes in files.
 git log
 What it does:Show full commit history.
 
-
+git show commit-id
+What it does:View details of a specific commit.
 
 
 
