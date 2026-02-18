@@ -59,7 +59,28 @@ What it does:View details of a specific commit.
 **Branching:**
 
 git branch
-What is does:List branches.
+What is does:List branches
+
+git branch branchname
+What it does:create branch
+
+git checkout -b branchname
+What it does:Create and switch branch
+
+git checkout branchname
+What it does:Switch branch
+
+git switch branchname
+What it does:Modern branch switching
+
+git switch -c branchname
+What it does:Create & switch (modern way)
+
+git branch -d branchname
+What it does:Delete branch
+
+
+
 
 
 
