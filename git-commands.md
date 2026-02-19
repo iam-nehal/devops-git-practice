@@ -34,6 +34,9 @@ What it does: Uploads commits from local repo to GitHub.
 Example:
 git push origin main
 
+git push -u origin main
+Uploads main branch to GitHub, -u :Sets upstream tracking so next time you can just run: git push
+
 git pull
 What it does: Downloads latest changes from remote repository.
 Example:
@@ -78,6 +81,11 @@ What it does:Create & switch (modern way)
 
 git branch -d branchname
 What it does:Delete branch
+
+git branch -M main
+What it does:Renames your current branch to main
+-m → rename branch
+-M → force rename (even if branch exists)
 
 
 
